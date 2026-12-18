@@ -1,0 +1,6 @@
+Agent Instructions for TDS 2026 Sep GA6 Question 2:
+1. Open the chart page provided in the question.
+2. Extract the exact date codes and corresponding revenue values.
+3. Format as a JSON object containing the assignment ID and a dictionary of date codes mapped to whole-dollar integers.
+4. Ensure README.md and extract.txt are included in the GitHub commit.
+5. Submit the public GitHub repository permalink to report.json including the full commit ID.
